@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="700" height="400" viewBox="-5 -5 710 410" content="&lt;mxfile host=&quot;app.diagrams.net&quot;&gt;&lt;diagram name=&quot;system-overview&quot;&gt;&lt;mxGraphModel&gt;&lt;root&gt;&lt;mxCell id=&quot;0&quot;/&gt;&lt;mxCell id=&quot;1&quot; parent=&quot;0&quot;/&gt;&lt;/root&gt;&lt;/mxGraphModel&gt;&lt;/diagram&gt;&lt;/mxfile&gt;">
+  <defs>
+    <style type="text/css">
+      .box { rx: 10; ry: 10; }
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#555" />
+    </marker>
+  </defs>
+  <rect x="-5" y="-5" width="710" height="410" fill="white" stroke="none"/>
+  <!-- タイトル -->
+  <text x="350" y="28" text-anchor="middle" font-size="18" font-weight="bold" fill="#333">システム概要 - AMAQ-chan 調査エージェント</text>
+  <!-- VSCode 枠 -->
+  <rect x="10" y="50" width="680" height="340" rx="12" ry="12" fill="none" stroke="#999" stroke-width="1.5" stroke-dasharray="8,4"/>
+  <text x="30" y="75" font-size="14" font-weight="bold" fill="#666">VSCode + Amazon Q 拡張機能</text>
+  <!-- プロンプト集 -->
+  <rect class="box" x="30" y="100" width="150" height="160" fill="#fff2cc" stroke="#d6b656" stroke-width="1.5"/>
+  <text x="105" y="125" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">プロンプト集</text>
+  <line x1="45" y1="135" x2="165" y2="135" stroke="#d6b656" stroke-width="0.5"/>
+  <text x="105" y="155" text-anchor="middle" font-size="10" fill="#666">@project-setup</text>
+  <text x="105" y="173" text-anchor="middle" font-size="10" fill="#666">@research-planning</text>
+  <text x="105" y="191" text-anchor="middle" font-size="10" fill="#666">@web-search-strategy</text>
+  <text x="105" y="209" text-anchor="middle" font-size="10" fill="#666">@information-analysis</text>
+  <text x="105" y="227" text-anchor="middle" font-size="10" fill="#666">@report-generation</text>
+  <!-- 矢印: プロンプト → Amazon Q -->
+  <line x1="180" y1="180" x2="230" y2="180" stroke="#555" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <text x="205" y="173" text-anchor="middle" font-size="9" fill="#888">呼び出し</text>
+  <!-- Amazon Q チャット -->
+  <rect class="box" x="235" y="110" width="180" height="140" fill="#d5e8d4" stroke="#82b366" stroke-width="1.5"/>
+  <text x="325" y="138" text-anchor="middle" font-size="14" font-weight="bold" fill="#333">Amazon Q</text>
+  <text x="325" y="158" text-anchor="middle" font-size="11" fill="#555">チャット機能</text>
+  <line x1="250" y1="168" x2="400" y2="168" stroke="#82b366" stroke-width="0.5"/>
+  <text x="325" y="190" text-anchor="middle" font-size="10" fill="#666">調査計画立案</text>
+  <text x="325" y="208" text-anchor="middle" font-size="10" fill="#666">情報収集・分析</text>
+  <text x="325" y="226" text-anchor="middle" font-size="10" fill="#666">レポート生成</text>
+  <!-- MCP -->
+  <rect class="box" x="260" y="290" width="150" height="70" fill="#e1d5e7" stroke="#9673a6" stroke-width="1.5"/>
+  <text x="335" y="318" text-anchor="middle" font-size="12" font-weight="bold" fill="#333">MCP</text>
+  <text x="335" y="338" text-anchor="middle" font-size="10" fill="#666">WEB検索</text>
+  <text x="335" y="353" text-anchor="middle" font-size="10" fill="#666">シーケンシャルシンキング</text>
+  <!-- 矢印: Amazon Q ←→ MCP -->
+  <line x1="325" y1="250" x2="325" y2="287" stroke="#555" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <!-- 矢印: Amazon Q → 出力 -->
+  <line x1="415" y1="180" x2="470" y2="180" stroke="#555" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <text x="442" y="173" text-anchor="middle" font-size="9" fill="#888">生成</text>
+  <!-- プロジェクト出力 -->
+  <rect class="box" x="475" y="100" width="190" height="160" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1.5"/>
+  <text x="570" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#333">プロジェクト出力</text>
+  <text x="570" y="148" text-anchor="middle" font-size="10" fill="#555">projects/[調査テーマ]/</text>
+  <line x1="490" y1="158" x2="650" y2="158" stroke="#6c8ebf" stroke-width="0.5"/>
+  <rect class="box" x="495" y="170" width="150" height="25" fill="#e8f0fe" stroke="#6c8ebf" stroke-width="0.8"/>
+  <text x="570" y="187" text-anchor="middle" font-size="10" fill="#666">research_data/ 収集データ</text>
+  <rect class="box" x="495" y="200" width="150" height="25" fill="#e8f0fe" stroke="#6c8ebf" stroke-width="0.8"/>
+  <text x="570" y="217" text-anchor="middle" font-size="10" fill="#666">analysis/ 分析結果</text>
+  <rect class="box" x="495" y="230" width="150" height="25" fill="#e8f0fe" stroke="#6c8ebf" stroke-width="0.8"/>
+  <text x="570" y="247" text-anchor="middle" font-size="10" fill="#666">reports/ 最終レポート</text>
+  <!-- 凡例 -->
+  <rect x="500" y="305" width="12" height="12" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+  <text x="518" y="316" font-size="10" fill="#555">入力（プロンプト）</text>
+  <rect x="500" y="325" width="12" height="12" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+  <text x="518" y="336" font-size="10" fill="#555">処理（AI）</text>
+  <rect x="500" y="345" width="12" height="12" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+  <text x="518" y="356" font-size="10" fill="#555">出力</text>
+  <rect x="500" y="365" width="12" height="12" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+  <text x="518" y="376" font-size="10" fill="#555">外部連携</text>
+</svg>

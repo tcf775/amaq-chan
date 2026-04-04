@@ -12,26 +12,7 @@ AMAQ-chanは、Amazon Qチャットに調査業務の各工程（計画→情報
 
 ## システム概要
 
-```
-VSCode + Amazon Q拡張機能
-│
-├── プロンプト呼び出し
-│   ├── @project-setup        ── 調査開始（プロジェクト作成・要件定義）
-│   ├── @research-planning    ── 調査計画立案
-│   ├── @web-search-strategy  ── WEB検索による情報収集
-│   ├── @information-analysis ── 収集情報の分析・整理
-│   └── @report-generation    ── レポート生成
-│
-├── MCP（Model Context Protocol）
-│   ├── WEB検索              ── 外部情報の取得
-│   └── シーケンシャルシンキング ── 段階的な思考支援
-│
-└── プロジェクト出力
-    └── projects/[調査テーマ]/
-        ├── research_data/    ── 収集データ
-        ├── analysis/         ── 分析結果
-        └── reports/          ── 最終レポート
-```
+![システム概要](docs/system-overview.drawio.svg)
 
 ### 調査フロー
 
